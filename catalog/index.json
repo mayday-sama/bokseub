@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "decks": [
+    {
+      "id": "food",
+      "version": 1,
+      "title": { "en": "Food and restaurants", "fr": "Cuisine et restaurants", "ko": "음식과 식당" },
+      "cardCount": 20,
+      "path": "decks/food.json"
+    },
+    {
+      "id": "verbs",
+      "version": 1,
+      "title": { "en": "Common verbs", "fr": "Verbes courants", "ko": "자주 쓰는 동사" },
+      "cardCount": 20,
+      "path": "decks/verbs.json"
+    }
+  ]
+}

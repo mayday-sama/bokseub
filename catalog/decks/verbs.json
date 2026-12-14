@@ -1,0 +1,32 @@
+{
+  "id": "verbs",
+  "version": 1,
+  "title": { "en": "Common verbs", "fr": "Verbes courants", "ko": "자주 쓰는 동사" },
+  "description": {
+    "en": "20 everyday verbs with simple polite examples.",
+    "fr": "20 verbes du quotidien avec des exemples polis simples.",
+    "ko": "쉬운 존댓말 예문과 함께 배우는 일상 동사 20개"
+  },
+  "cards": [
+    { "hangul": "가다", "romanization": "gada", "meaning": { "en": "to go", "fr": "aller" }, "example": { "ko": "주말에 부산에 가요.", "en": "I'm going to Busan this weekend.", "fr": "Je vais à Busan ce week-end." } },
+    { "hangul": "오다", "romanization": "oda", "meaning": { "en": "to come", "fr": "venir" }, "example": { "ko": "친구가 집에 와요.", "en": "A friend is coming over.", "fr": "Un ami vient à la maison." } },
+    { "hangul": "먹다", "romanization": "meokda", "meaning": { "en": "to eat", "fr": "manger" }, "example": { "ko": "열두 시에 점심을 먹어요.", "en": "I eat lunch at twelve.", "fr": "Je déjeune à midi." } },
+    { "hangul": "마시다", "romanization": "masida", "meaning": { "en": "to drink", "fr": "boire" }, "example": { "ko": "물을 많이 마셔요.", "en": "I drink a lot of water.", "fr": "Je bois beaucoup d'eau." } },
+    { "hangul": "보다", "romanization": "boda", "meaning": { "en": "to see, to watch", "fr": "voir, regarder" }, "example": { "ko": "저녁에 드라마를 봐요.", "en": "I watch a drama in the evening.", "fr": "Le soir, je regarde une série." } },
+    { "hangul": "듣다", "romanization": "deutda", "meaning": { "en": "to listen", "fr": "écouter" }, "example": { "ko": "음악을 들어요.", "en": "I listen to music.", "fr": "J'écoute de la musique." } },
+    { "hangul": "읽다", "romanization": "ikda", "meaning": { "en": "to read", "fr": "lire" }, "example": { "ko": "신문을 읽어요.", "en": "I read the newspaper.", "fr": "Je lis le journal." } },
+    { "hangul": "쓰다", "romanization": "sseuda", "meaning": { "en": "to write; to use", "fr": "écrire ; utiliser" }, "example": { "ko": "친구에게 편지를 써요.", "en": "I write a letter to a friend.", "fr": "J'écris une lettre à un ami." } },
+    { "hangul": "말하다", "romanization": "malhada", "meaning": { "en": "to speak, to say", "fr": "parler, dire" }, "example": { "ko": "천천히 말해 주세요.", "en": "Please speak slowly.", "fr": "Parlez lentement, s'il vous plaît." } },
+    { "hangul": "배우다", "romanization": "baeuda", "meaning": { "en": "to learn", "fr": "apprendre" }, "example": { "ko": "요리를 배워요.", "en": "I'm learning to cook.", "fr": "J'apprends à cuisiner." } },
+    { "hangul": "공부하다", "romanization": "gongbuhada", "meaning": { "en": "to study", "fr": "étudier" }, "example": { "ko": "도서관에서 공부해요.", "en": "I study at the library.", "fr": "J'étudie à la bibliothèque." } },
+    { "hangul": "일하다", "romanization": "ilhada", "meaning": { "en": "to work", "fr": "travailler" }, "example": { "ko": "아버지는 은행에서 일해요.", "en": "My father works at a bank.", "fr": "Mon père travaille dans une banque." } },
+    { "hangul": "만나다", "romanization": "mannada", "meaning": { "en": "to meet", "fr": "rencontrer, retrouver" }, "example": { "ko": "카페에서 만나요.", "en": "Let's meet at the café.", "fr": "On se retrouve au café." } },
+    { "hangul": "사다", "romanization": "sada", "meaning": { "en": "to buy", "fr": "acheter" }, "example": { "ko": "어제 옷을 샀어요.", "en": "I bought clothes yesterday.", "fr": "Hier, j'ai acheté des vêtements." } },
+    { "hangul": "자다", "romanization": "jada", "meaning": { "en": "to sleep", "fr": "dormir" }, "example": { "ko": "열한 시에 자요.", "en": "I go to bed at eleven.", "fr": "Je me couche à onze heures." } },
+    { "hangul": "일어나다", "romanization": "ireonada", "meaning": { "en": "to get up", "fr": "se lever" }, "example": { "ko": "일곱 시에 일어나요.", "en": "I get up at seven.", "fr": "Je me lève à sept heures." } },
+    { "hangul": "좋아하다", "romanization": "joahada", "meaning": { "en": "to like", "fr": "aimer" }, "example": { "ko": "저는 고양이를 좋아해요.", "en": "I like cats.", "fr": "J'aime les chats." } },
+    { "hangul": "알다", "romanization": "alda", "meaning": { "en": "to know", "fr": "savoir, connaître" }, "example": { "ko": "그 사람을 알아요.", "en": "I know that person.", "fr": "Je connais cette personne." } },
+    { "hangul": "기다리다", "romanization": "gidarida", "meaning": { "en": "to wait", "fr": "attendre" }, "example": { "ko": "잠깐만 기다려 주세요.", "en": "Please wait a moment.", "fr": "Attendez un instant, s'il vous plaît." } },
+    { "hangul": "살다", "romanization": "salda", "meaning": { "en": "to live", "fr": "vivre, habiter" }, "example": { "ko": "저는 서울에 살아요.", "en": "I live in Seoul.", "fr": "J'habite à Séoul." } }
+  ]
+}

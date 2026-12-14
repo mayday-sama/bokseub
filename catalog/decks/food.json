@@ -1,0 +1,32 @@
+{
+  "id": "food",
+  "version": 1,
+  "title": { "en": "Food and restaurants", "fr": "Cuisine et restaurants", "ko": "음식과 식당" },
+  "description": {
+    "en": "20 words to order, eat and talk about food.",
+    "fr": "20 mots pour commander, manger et parler de cuisine.",
+    "ko": "주문하고 먹고 음식에 대해 이야기하는 어휘 20개"
+  },
+  "cards": [
+    { "hangul": "음식", "romanization": "eumsik", "meaning": { "en": "food", "fr": "nourriture, cuisine" }, "example": { "ko": "한국 음식을 좋아해요.", "en": "I like Korean food.", "fr": "J'aime la cuisine coréenne." } },
+    { "hangul": "커피", "romanization": "keopi", "meaning": { "en": "coffee", "fr": "café" }, "example": { "ko": "아침에 커피를 마셔요.", "en": "I drink coffee in the morning.", "fr": "Je bois du café le matin." } },
+    { "hangul": "차", "romanization": "cha", "meaning": { "en": "tea", "fr": "thé" }, "example": { "ko": "따뜻한 차 한 잔 주세요.", "en": "A cup of hot tea, please.", "fr": "Un thé chaud, s'il vous plaît." } },
+    { "hangul": "우유", "romanization": "uyu", "meaning": { "en": "milk", "fr": "lait" }, "example": { "ko": "우유를 사야 해요.", "en": "I need to buy milk.", "fr": "Je dois acheter du lait." } },
+    { "hangul": "빵", "romanization": "ppang", "meaning": { "en": "bread", "fr": "pain" }, "example": { "ko": "빵집에서 빵을 샀어요.", "en": "I bought bread at the bakery.", "fr": "J'ai acheté du pain à la boulangerie." } },
+    { "hangul": "고기", "romanization": "gogi", "meaning": { "en": "meat", "fr": "viande" }, "example": { "ko": "저는 고기를 안 먹어요.", "en": "I don't eat meat.", "fr": "Je ne mange pas de viande." } },
+    { "hangul": "생선", "romanization": "saengseon", "meaning": { "en": "fish (as food)", "fr": "poisson (à manger)" }, "example": { "ko": "저녁에 생선을 구웠어요.", "en": "I grilled fish for dinner.", "fr": "J'ai grillé du poisson pour le dîner." } },
+    { "hangul": "과일", "romanization": "gwail", "meaning": { "en": "fruit", "fr": "fruit" }, "example": { "ko": "과일을 많이 먹어요.", "en": "I eat a lot of fruit.", "fr": "Je mange beaucoup de fruits." } },
+    { "hangul": "사과", "romanization": "sagwa", "meaning": { "en": "apple", "fr": "pomme" }, "example": { "ko": "이 사과는 달아요.", "en": "This apple is sweet.", "fr": "Cette pomme est sucrée." } },
+    { "hangul": "채소", "romanization": "chaeso", "meaning": { "en": "vegetables", "fr": "légumes" }, "example": { "ko": "채소는 몸에 좋아요.", "en": "Vegetables are good for you.", "fr": "Les légumes sont bons pour la santé." } },
+    { "hangul": "계란", "romanization": "gyeran", "meaning": { "en": "egg", "fr": "œuf" }, "example": { "ko": "계란 두 개를 넣으세요.", "en": "Add two eggs.", "fr": "Ajoutez deux œufs." } },
+    { "hangul": "라면", "romanization": "ramyeon", "meaning": { "en": "instant noodles", "fr": "nouilles instantanées" }, "example": { "ko": "밤에 라면을 끓였어요.", "en": "I made ramyeon late at night.", "fr": "J'ai préparé des ramyeon tard le soir." } },
+    { "hangul": "식당", "romanization": "sikdang", "meaning": { "en": "restaurant", "fr": "restaurant" }, "example": { "ko": "학교 앞에 식당이 있어요.", "en": "There's a restaurant in front of the school.", "fr": "Il y a un restaurant devant l'école." } },
+    { "hangul": "메뉴", "romanization": "menyu", "meaning": { "en": "menu", "fr": "menu, carte" }, "example": { "ko": "메뉴 좀 보여 주세요.", "en": "Please show me the menu.", "fr": "Montrez-moi la carte, s'il vous plaît." } },
+    { "hangul": "숟가락", "romanization": "sutgarak", "meaning": { "en": "spoon", "fr": "cuillère" }, "example": { "ko": "숟가락으로 국을 먹어요.", "en": "I eat soup with a spoon.", "fr": "Je mange la soupe avec une cuillère." } },
+    { "hangul": "젓가락", "romanization": "jeotgarak", "meaning": { "en": "chopsticks", "fr": "baguettes" }, "example": { "ko": "젓가락을 잘 써요.", "en": "I'm good with chopsticks.", "fr": "Je me sers bien des baguettes." } },
+    { "hangul": "맵다", "romanization": "maepda", "meaning": { "en": "to be spicy", "fr": "être épicé" }, "example": { "ko": "떡볶이가 너무 매워요.", "en": "The tteokbokki is too spicy.", "fr": "Les tteokbokki sont trop épicés." } },
+    { "hangul": "달다", "romanization": "dalda", "meaning": { "en": "to be sweet", "fr": "être sucré" }, "example": { "ko": "이 케이크는 너무 달아요.", "en": "This cake is too sweet.", "fr": "Ce gâteau est trop sucré." } },
+    { "hangul": "배고프다", "romanization": "baegopeuda", "meaning": { "en": "to be hungry", "fr": "avoir faim" }, "example": { "ko": "배고파요. 밥 먹으러 가요.", "en": "I'm hungry. Let's go eat.", "fr": "J'ai faim. Allons manger." } },
+    { "hangul": "주문하다", "romanization": "jumunhada", "meaning": { "en": "to order", "fr": "commander" }, "example": { "ko": "비빔밥을 주문했어요.", "en": "I ordered bibimbap.", "fr": "J'ai commandé un bibimbap." } }
+  ]
+}
