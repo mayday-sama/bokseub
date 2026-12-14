@@ -1,0 +1,21 @@
+# A wrong answer in the typing exercise shows the correction.
+# (Maestro types ASCII only on Android, so the flow checks the wrong-answer path.)
+appId: me.maydaysama.bokseup
+name: Typing exercise feedback
+---
+- launchApp:
+    clearState: true
+- tapOn:
+    id: deck-essentials
+- tapOn:
+    id: start-typing
+- assertVisible: hello
+- tapOn:
+    id: typing-input
+- inputText: abc
+- tapOn:
+    id: typing-check
+- assertVisible: Not quite
+- assertVisible: 'Answer: 안녕하세요'
+- tapOn:
+    id: typing-next

@@ -1,0 +1,17 @@
+# Review one card from the built-in deck with the buttons.
+appId: me.maydaysama.bokseup
+name: Review a card
+---
+- launchApp:
+    clearState: true
+- tapOn:
+    id: deck-essentials
+- tapOn:
+    id: start-review
+- assertVisible: 0 of 40
+- tapOn:
+    id: show-answer
+- assertVisible: hello
+- tapOn:
+    id: grade-good
+- assertVisible: 1 of 40

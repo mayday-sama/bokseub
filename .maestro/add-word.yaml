@@ -1,0 +1,14 @@
+# The add-word form refuses a Korean field written in Latin letters.
+appId: me.maydaysama.bokseup
+name: Add word validation
+---
+- launchApp:
+    clearState: true
+- tapOn: Add a word
+- tapOn:
+    id: field-hangul
+- inputText: hello
+- tapOn:
+    id: save-word
+- assertVisible: Use Hangul characters.
+- assertVisible: This field is required.
