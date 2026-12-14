@@ -34,8 +34,8 @@ export default function StatsScreen() {
   const allWords = byStatus.reduce((sum, s) => sum + s.count, 0);
 
   return (
-    <Screen>
-      <Text variant="title" accessibilityRole="header" className="mt-12">
+    <Screen tab>
+      <Text variant="title" accessibilityRole="header">
         {t('stats.title')}
       </Text>
       <View className="flex-row flex-wrap gap-3">

@@ -1,16 +1,12 @@
 import { DarkTheme, DefaultTheme, ThemeProvider as NavigationThemeProvider } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
-import { colorScheme, useColorScheme } from 'nativewind';
+import { colorScheme } from 'nativewind';
 import { useEffect, type ReactNode } from 'react';
 import { View } from 'react-native';
 
 import { useSettings } from '@/stores/settings';
-import { rgb, themeVariables, type Scheme } from '@/theme/tokens';
-
-/** Light or dark, after applying the user's choice ("system" follows the phone). */
-export function useScheme(): Scheme {
-  return useColorScheme().colorScheme === 'dark' ? 'dark' : 'light';
-}
+import { rgb, themeVariables } from '@/theme/tokens';
+import { useScheme } from '@/theme/use-scheme';
 
 /**
  * Applies the theme in three places:

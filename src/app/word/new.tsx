@@ -9,7 +9,7 @@ import { db } from '@/db/client';
 import { addUserWord } from '@/features/decks/repository';
 import { emptyWordForm, wordFormSchema, type WordForm } from '@/features/decks/word-form';
 import i18n from '@/i18n';
-import { useScheme } from '@/providers/theme-provider';
+import { useScheme } from '@/theme/use-scheme';
 import { rgb } from '@/theme/tokens';
 
 type FieldName = keyof WordForm;

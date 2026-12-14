@@ -8,7 +8,7 @@ import { checkAnswer, type AnswerCheck } from '@/features/hangul/check-answer';
 import { speakKorean } from '@/features/speech/speak';
 import type { GradeName } from '@/features/srs/scheduler';
 import { useMeaning } from '@/hooks/use-localized';
-import { useScheme } from '@/providers/theme-provider';
+import { useScheme } from '@/theme/use-scheme';
 import { rgb } from '@/theme/tokens';
 
 import { AnswerFeedback } from './answer-feedback';

@@ -5,6 +5,7 @@ import { Pressable, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Button, Surface, Text } from '@/components/ui';
+import { WEB_TAB_BAR_OFFSET } from '@/components/ui/screen';
 import { useDecksSummary } from '@/features/decks/queries';
 import { useDeckTitle } from '@/hooks/use-localized';
 import { useNow } from '@/hooks/use-now';
@@ -22,7 +23,7 @@ export default function DecksScreen() {
       <FlashList
         data={decks}
         keyExtractor={(deck) => deck.id}
-        contentContainerStyle={{ padding: 16 }}
+        contentContainerStyle={{ padding: 16, paddingTop: 16 + WEB_TAB_BAR_OFFSET }}
         ItemSeparatorComponent={() => <View className="h-3" />}
         ListHeaderComponent={
           <Text variant="title" className="mb-4" accessibilityRole="header">

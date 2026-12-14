@@ -1,7 +1,7 @@
 import { NativeTabs } from 'expo-router/native-tabs';
 import { useTranslation } from 'react-i18next';
 
-import { useScheme } from '@/providers/theme-provider';
+import { useScheme } from '@/theme/use-scheme';
 import { rgb } from '@/theme/tokens';
 
 /**

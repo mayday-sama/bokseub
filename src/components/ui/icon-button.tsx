@@ -2,7 +2,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import type { ComponentProps } from 'react';
 import { Pressable } from 'react-native';
 
-import { useScheme } from '@/providers/theme-provider';
+import { useScheme } from '@/theme/use-scheme';
 import { rgb, type ColorToken } from '@/theme/tokens';
 
 type IconName = ComponentProps<typeof Ionicons>['name'];

@@ -52,8 +52,8 @@ export default function SettingsScreen() {
   };
 
   return (
-    <Screen>
-      <Text variant="title" accessibilityRole="header" className="mt-12">
+    <Screen tab>
+      <Text variant="title" accessibilityRole="header">
         {t('settings.title')}
       </Text>
 

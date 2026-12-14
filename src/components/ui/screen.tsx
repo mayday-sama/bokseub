@@ -1,25 +1,41 @@
 import type { ReactNode } from 'react';
-import { ScrollView, View } from 'react-native';
+import { Platform, ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { cn } from '@/lib/cn';
 
+/** On web, Expo Router draws the tab bar as a floating bar at the top of the page. */
+export const WEB_TAB_BAR_OFFSET = Platform.OS === 'web' ? 64 : 0;
+
 /**
  * Page container: safe area (notch, home indicator), padding and an optional scroll.
- * The top edge is left to the navigation header when there is one.
+ * Screens with a navigation header leave the top edge to it; tab screens have
+ * no header (`tab`), so they handle the top edge themselves.
  */
 export function Screen({
   children,
   scroll = true,
+  tab = false,
   className = '',
 }: {
   children: ReactNode;
   scroll?: boolean;
+  tab?: boolean;
   className?: string;
 }) {
-  const content = <View className={cn('gap-4 p-4', className)}>{children}</View>;
+  const content = (
+    <View
+      className={cn('gap-4 p-4', className)}
+      style={tab ? { paddingTop: 16 + WEB_TAB_BAR_OFFSET } : undefined}
+    >
+      {children}
+    </View>
+  );
   return (
-    <SafeAreaView edges={['left', 'right', 'bottom']} className="flex-1 bg-background">
+    <SafeAreaView
+      edges={tab ? ['top', 'left', 'right'] : ['left', 'right', 'bottom']}
+      className="flex-1 bg-background"
+    >
       {scroll ? (
         <ScrollView contentInsetAdjustmentBehavior="automatic" keyboardShouldPersistTaps="handled">
           {content}
