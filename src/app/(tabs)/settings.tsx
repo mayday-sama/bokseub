@@ -14,7 +14,7 @@ import {
 import { useSettings, type ThemePreference } from '@/stores/settings';
 
 const REMINDER_HOURS = [8, 12, 19, 21] as const;
-const REPOSITORY_URL = 'https://github.com/mayday-sama/bokseup';
+const REPOSITORY_URL = 'https://github.com/mayday-sama/bokseub';
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (

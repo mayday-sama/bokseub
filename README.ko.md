@@ -42,8 +42,8 @@ ts-fsrs, i18next, Sentry, Jest와 React Native Testing Library, Maestro, GitHub 
 Node.js 24 이상이 필요합니다.
 
 ```bash
-git clone https://github.com/mayday-sama/bokseup.git
-cd bokseup
+git clone https://github.com/mayday-sama/bokseub.git
+cd bokseub
 npm install
 cp .env.example .env
 npx expo run:ios      # 또는 npx expo run:android

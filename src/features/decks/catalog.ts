@@ -12,7 +12,7 @@ import { importDeck } from './repository';
  */
 export const CATALOG_URL =
   process.env.EXPO_PUBLIC_CATALOG_URL ??
-  'https://raw.githubusercontent.com/mayday-sama/bokseup/main/catalog/';
+  'https://raw.githubusercontent.com/mayday-sama/bokseub/main/catalog/';
 
 async function fetchJson(url: string): Promise<unknown> {
   const response = await fetch(url);

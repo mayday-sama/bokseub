@@ -112,8 +112,8 @@ import, so it is tested without a device.
 You need Node.js 24 or later.
 
 ```bash
-git clone https://github.com/mayday-sama/bokseup.git
-cd bokseup
+git clone https://github.com/mayday-sama/bokseub.git
+cd bokseub
 npm install
 cp .env.example .env
 ```
