@@ -1,15 +1,15 @@
 import { View } from 'react-native';
 
-import { IconButton, Text } from '@/components/ui';
+import { Text } from '@/components/ui';
 import type { Card } from '@/db/schema';
-import { speakKorean } from '@/features/speech/speak';
 import { useExample, useMeaning } from '@/hooks/use-localized';
 import { useSettings } from '@/stores/settings';
-import { useTranslation } from 'react-i18next';
 
-/** Front: the Korean word, with a button to hear it. */
+/**
+ * Front: the Korean word. The card is one touch target, so buttons do not go in here:
+ * a tap on them would also flip the card, and screen readers could not reach them.
+ */
 export function CardFront({ card }: { card: Card }) {
-  const { t } = useTranslation();
   const showRomanization = useSettings((s) => s.showRomanization);
   return (
     <>
@@ -17,11 +17,6 @@ export function CardFront({ card }: { card: Card }) {
         {card.hangul}
       </Text>
       {showRomanization ? <Text variant="muted">{card.romanization}</Text> : null}
-      <IconButton
-        icon="volume-high"
-        accessibilityLabel={t('deck.listen', { word: card.hangul })}
-        onPress={() => speakKorean(card.hangul)}
-      />
     </>
   );
 }

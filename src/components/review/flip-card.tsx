@@ -21,7 +21,7 @@ import { Text } from '@/components/ui';
 
 /** How far (in points) the card must travel, or how fast, to count as a swipe. */
 const SWIPE_DISTANCE = 120;
-const SWIPE_VELOCITY = 800;
+const SWIPE_VELOCITY = 600;
 
 export type SwipeDirection = 'left' | 'right';
 
@@ -55,6 +55,7 @@ export function FlipCard({
   const reduceMotion = useReducedMotion();
   const rotation = useSharedValue(flipped ? 180 : 0);
   const translateX = useSharedValue(0);
+  const startX = useSharedValue(0);
 
   useEffect(() => {
     rotation.value = withTiming(flipped ? 180 : 0, { duration: reduceMotion ? 0 : 350 });
@@ -70,14 +71,21 @@ export function FlipCard({
     enabled: flipped,
     // Only horizontal moves start a swipe, so vertical scrolling stays possible.
     activeOffsetX: [-15, 15],
+    onBegin: (event) => {
+      startX.value = event.absoluteX;
+    },
     onUpdate: (event) => {
       translateX.value = event.translationX;
     },
     onDeactivate: (event) => {
-      const far = Math.abs(event.translationX) > SWIPE_DISTANCE;
+      // translationX restarts from 0 when the gesture activates. On a quick swipe, or when
+      // the phone is busy, most of the move can happen before that: measure it ourselves,
+      // from where the finger touched the screen.
+      const travel = event.absoluteX - startX.value;
+      const far = Math.abs(travel) > SWIPE_DISTANCE;
       const fast = Math.abs(event.velocityX) > SWIPE_VELOCITY;
       if (far || fast) {
-        const direction: SwipeDirection = event.translationX > 0 ? 'right' : 'left';
+        const direction: SwipeDirection = travel > 0 ? 'right' : 'left';
         translateX.value = withTiming(direction === 'right' ? 600 : -600, { duration: 200 }, () => {
           scheduleOnRN(onSwipe, direction);
         });

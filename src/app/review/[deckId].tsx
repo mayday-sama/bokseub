@@ -7,10 +7,11 @@ import { CardBack, CardFront } from '@/components/review/card-faces';
 import { FlipCard } from '@/components/review/flip-card';
 import { GradeButtons } from '@/components/review/grade-buttons';
 import { TypingExercise } from '@/components/review/typing-exercise';
-import { Button, Screen, Surface, Text } from '@/components/ui';
+import { Button, IconButton, Screen, Surface, Text } from '@/components/ui';
 import { db } from '@/db/client';
 import type { Card } from '@/db/schema';
 import { allCards, dueCards, recordReview } from '@/features/decks/repository';
+import { speakKorean } from '@/features/speech/speak';
 import { previewDueDates, type GradeName } from '@/features/srs/scheduler';
 import { advanceQueue } from '@/features/srs/session-queue';
 import { useMeaning } from '@/hooks/use-localized';
@@ -98,6 +99,13 @@ export default function ReviewScreen() {
             front={<CardFront card={card} />}
             back={<CardBack card={card} />}
           />
+          <View className="items-center">
+            <IconButton
+              icon="volume-high"
+              accessibilityLabel={t('deck.listen', { word: card.hangul })}
+              onPress={() => speakKorean(card.hangul)}
+            />
+          </View>
           {flipped && dueDates ? (
             <>
               <GradeButtons dueDates={dueDates} now={now} onGrade={answer} />

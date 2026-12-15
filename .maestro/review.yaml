@@ -9,6 +9,10 @@ name: Review a card
 - tapOn:
     id: start-review
 - assertVisible: 0 of 40
+# Listening to the word must not flip the card.
+- tapOn: Listen to 안녕하세요
+- assertVisible:
+    id: show-answer
 - tapOn:
     id: show-answer
 - assertVisible: hello

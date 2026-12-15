@@ -14,6 +14,9 @@ gestures (`usePanGesture`, `useTapGesture`, `useCompetingGestures`).
 - Only the result (the card was swiped right) goes back to JavaScript, with
   `scheduleOnRN`.
 - The pan gesture only starts after 15 points of horizontal movement, so a tap stays a tap.
+- The swipe distance is measured from where the finger touched the screen, not with
+  `translationX`, which restarts from 0 when the gesture activates. On iOS a quick swipe can
+  be over before that, and it was then counted as no movement at all.
 
 ## Accessibility
 
@@ -21,6 +24,9 @@ A screen reader cannot perform a custom swipe. The screen always shows regular b
 ("Show answer", then the four grades), the card has a label with its content, and the
 flip animation is skipped when the system "reduce motion" setting is on
 (`useReducedMotion`).
+
+The listen button sits below the card, not inside it. The card is a single touch target, so a
+button inside it would also flip the card, and VoiceOver could not reach it.
 
 ## Note
 
