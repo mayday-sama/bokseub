@@ -97,7 +97,7 @@ export default function NewWordScreen() {
   });
 
   return (
-    <Screen>
+    <Screen avoidKeyboard>
       <Text variant="muted">{t('word.intro')}</Text>
       <Field control={control} name="hangul" label={t('word.hangul')} korean />
       <Field control={control} name="romanization" label={t('word.romanization')} />

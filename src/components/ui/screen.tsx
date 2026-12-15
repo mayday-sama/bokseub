@@ -16,11 +16,14 @@ export function Screen({
   children,
   scroll = true,
   tab = false,
+  avoidKeyboard = false,
   className = '',
 }: {
   children: ReactNode;
   scroll?: boolean;
   tab?: boolean;
+  /** iOS: scrolls so the keyboard does not cover the focused field. For long forms only. */
+  avoidKeyboard?: boolean;
   className?: string;
 }) {
   const content = (
@@ -39,8 +42,7 @@ export function Screen({
       {scroll ? (
         <ScrollView
           contentInsetAdjustmentBehavior="automatic"
-          // iOS: scrolls so that the keyboard never covers the focused field.
-          automaticallyAdjustKeyboardInsets
+          automaticallyAdjustKeyboardInsets={avoidKeyboard}
           keyboardShouldPersistTaps="handled"
         >
           {content}
