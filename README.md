@@ -122,7 +122,7 @@ The app uses native modules (MMKV, Sentry), so it runs in a
 [development build](https://docs.expo.dev/develop/development-builds/introduction/), not in
 Expo Go.
 
-**iOS simulator** (macOS with Xcode):
+**iOS simulator** (macOS with Xcode and [CocoaPods](https://cocoapods.org)):
 
 ```bash
 npx expo run:ios

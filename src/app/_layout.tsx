@@ -10,7 +10,7 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { Button, Screen, Text } from '@/components/ui';
 import { configureNotifications } from '@/features/reminders/reminder';
-import { Sentry } from '@/lib/sentry';
+import { Sentry, sentryEnabled } from '@/lib/sentry';
 import { DataProvider } from '@/providers/data-provider';
 import { LanguageSync } from '@/providers/language-sync';
 import { ThemeProvider } from '@/providers/theme-provider';
@@ -94,4 +94,4 @@ function RootLayout() {
   );
 }
 
-export default Sentry.wrap(RootLayout);
+export default sentryEnabled ? Sentry.wrap(RootLayout) : RootLayout;

@@ -50,6 +50,8 @@ export default function DeckScreen() {
       <FlashList
         data={cards}
         keyExtractor={(card) => String(card.id)}
+        // The iOS header is translucent: this keeps the top of the list below it.
+        contentInsetAdjustmentBehavior="automatic"
         contentContainerStyle={{ padding: 16 }}
         renderItem={({ item }) => <WordRow card={item} />}
         ListHeaderComponent={

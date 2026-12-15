@@ -37,7 +37,12 @@ export function Screen({
       className="flex-1 bg-background"
     >
       {scroll ? (
-        <ScrollView contentInsetAdjustmentBehavior="automatic" keyboardShouldPersistTaps="handled">
+        <ScrollView
+          contentInsetAdjustmentBehavior="automatic"
+          // iOS: scrolls so that the keyboard never covers the focused field.
+          automaticallyAdjustKeyboardInsets
+          keyboardShouldPersistTaps="handled"
+        >
           {content}
         </ScrollView>
       ) : (
