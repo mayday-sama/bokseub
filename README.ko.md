@@ -9,10 +9,10 @@ React Native 앱을 처음부터 끝까지 직접 만들어 보려고 이 앱을
 [English README](README.md)
 
 <p>
-  <img src="docs/screenshots/decks.jpg" width="200" alt="단어장 목록" />
-  <img src="docs/screenshots/review-back.jpg" width="200" alt="복습 카드와 네 개의 답 버튼" />
-  <img src="docs/screenshots/typing.jpg" width="200" alt="틀린 모음을 알려 주는 받아쓰기" />
-  <img src="docs/screenshots/stats-dark.jpg" width="200" alt="다크 모드 통계" />
+  <img src="docs/screenshots/decks.png" width="200" alt="단어장 목록" />
+  <img src="docs/screenshots/review.png" width="200" alt="복습 카드와 네 개의 답 버튼" />
+  <img src="docs/screenshots/typing.png" width="200" alt="틀린 모음을 알려 주는 받아쓰기" />
+  <img src="docs/screenshots/stats-dark.png" width="200" alt="다크 모드 통계" />
 </p>
 
 ## 기능

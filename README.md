@@ -8,13 +8,13 @@ this app to review my own vocabulary every day, and to learn React Native from e
 [한국어 README](README.ko.md)
 
 <p>
-  <img src="docs/screenshots/decks.jpg" width="200" alt="Deck list" />
-  <img src="docs/screenshots/review-back.jpg" width="200" alt="Review card with the four answer buttons" />
-  <img src="docs/screenshots/typing.jpg" width="200" alt="Typing exercise showing which vowel is wrong" />
-  <img src="docs/screenshots/stats-dark.jpg" width="200" alt="Statistics in dark mode" />
+  <img src="docs/screenshots/decks.png" width="200" alt="Deck list" />
+  <img src="docs/screenshots/review.png" width="200" alt="Review card with the four answer buttons" />
+  <img src="docs/screenshots/typing.png" width="200" alt="Typing exercise showing which vowel is wrong" />
+  <img src="docs/screenshots/stats-dark.png" width="200" alt="Statistics in Korean and dark mode" />
 </p>
 
-<sub>Screenshots from the web build at phone size.</sub>
+<sub>iOS simulator (iPhone 18 Pro). The last one shows the Korean interface in dark mode.</sub>
 
 ## Features
 
